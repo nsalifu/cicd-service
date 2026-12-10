@@ -1,0 +1,16 @@
+services:
+  cicd-service:
+    image: cicd-service:local
+#    image: nsalifu/cicd-service:${IMAGE_TAG:-latest}
+    container_name: cicd-service
+    ports:
+      - "8081:8081"
+    environment:
+      - SERVER_PORT=8081
+    restart: unless-stopped
+    networks:
+        - default
+
+networks:
+    default:
+        name: cicd-network
