@@ -1,7 +1,7 @@
 services:
   cicd-service:
-    image: cicd-service:local
-#    image: nsalifu/cicd-service:${IMAGE_TAG:-latest}
+#    image: cicd-service:local
+    image: nsalifu/cicd-service:${IMAGE_TAG:-latest}
     container_name: cicd-service
     ports:
       - "8081:8081"

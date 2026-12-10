@@ -11,6 +11,6 @@ public class GreetingsController {
 
     @GetMapping()
     public String hello() {
-        return "Hey!, this is a greeting from njidda salifu";
+        return "Hey!, this is a greeting from salifu";
     }
 }
