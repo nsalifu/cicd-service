@@ -5,11 +5,11 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/hello")
+@RequestMapping("/api")
 public class GreetingsController {
     public GreetingsController() {}
 
-    @GetMapping()
+    @GetMapping("/hello")
     public String hello() {
         return "Hey!, this is a greeting from salifu";
     }
